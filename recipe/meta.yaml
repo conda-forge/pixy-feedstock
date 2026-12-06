@@ -10,7 +10,7 @@ source:
   sha256: 3b78ab25a19c2a9061e6c4689ae9a985135df080413c8ac0d483b374e934a29c
 
 build:
-  number: 0
+  number: 1
   script: {{ PYTHON }} -m pip install . --no-deps -vv
   skip: true  # [win or py<310 or py>314]
   entry_points:
